@@ -17,12 +17,12 @@ export const experience: IExperience[] = [
     organization: "Perci Health (UK, remote)",
     duration: { start: "Apr 2025", end: "Present" },
     description:
-      "Across two engagements I built nearly all of Perci's CRM, from the React interface for referrals to the Node.js backend.\n" +
+      "Built CRM, from the React interface for referrals to the Node.js backend.\n" +
       "Returned to co-lead architecture for the oncology care platform in a team of seven. Designed the Medplum FHIR data model, Firestore schema and versioned APIs used by the Flutter member and clinician apps.\n" +
       "Cut response times for selected API calls from 30 seconds to 1 second by moving work to GCP Pub/Sub. Built safeguards against concurrent updates across the APIs.\n" +
-      "Built member entitlements for plans, allowances and billing. Integrated Awell care pathways, Cal.com scheduling and GetStream messaging.\n" +
+      "Built a TypeScript benefits system that checks coverage, tracks member allowances and handles billing through Xero. Refined the original seven-page brief with AI-assisted prototypes.\n" +
       "Implemented multi-factor authentication with Descope, role-based access to patient data and audit trails in Medplum. Kept personally identifiable information out of logs.\n" +
-      "Used AI to prototype plan settings and test workflows. Security testing with Anthropic's Claude Mythos is planned.",
+      "Integrated Awell care pathways, Cal.com scheduling and GetStream messaging.",
     tags: [
       "TypeScript",
       "React",
@@ -43,7 +43,7 @@ export const experience: IExperience[] = [
     duration: { start: "Feb 2024", end: "Mar 2025" },
     description:
       "Contributed to the Core Platform team within a large UK marketplace company with more than 100 engineers, delivering shared tooling and platform upgrades used by more than 10 engineering teams across multiple products, improving consistency and development efficiency.\n" +
-      "Built image retrieval for a Gemini prototype on Google Cloud using Cloud Run and Firestore. It used image embeddings to find relevant images from free-text queries.\n" +
+      "Prototyped image search with Gemini on Google Cloud Run. Combined retrieval-augmented generation (RAG) with image embeddings stored in Firestore to match free-text descriptions to images.\n" +
       "Shipped an LLM-based feature for moderating marketplace reviews.\n" +
       "Owned the migration of Google Cloud Functions from v1 to v2 and upgraded organization tooling and backend services to .NET 8 and .NET 9 for the Bidding and Trades teams, increasing reliability, reducing cold starts, and improving deployment performance.\n" +
       "Enhanced organization-wide libraries by improving the internal logging system and implementing Streaming Pull support for GCP Pub/Sub consumers, increasing message throughput, reducing processing latency, and eliminating hundreds of incorrect error reports per day.\n" +

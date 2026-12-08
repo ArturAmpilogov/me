@@ -1,14 +1,17 @@
 export const technologies: { primary: readonly string[]; secondary: readonly string[] } = {
   primary: [
-    "Medplum FHIR",
     "Backend services (12 years)",
     "ASP.NET (Core) (6 years)",
     "Windows Presentation Foundation (WPF) (6 years)",
     "React.JS (7 years)",
     "Node.JS (7 years)",
+    "Medplum FHIR",
+    "PostgreSQL",
     "CSS (15 years)",
     "HTML (15 years)",
     "OpenAI/Prompt engineering (2 years)",
+    "RAG, embeddings and semantic search",
+    "LLM evaluation harnesses and guardrails",
   ],
   secondary: [
     "AWS",
@@ -31,7 +34,6 @@ export const technologies: { primary: readonly string[]; secondary: readonly str
     "Flask",
     "Flutter",
     "MS SQL",
-    "PostgreSQL",
     "MySQL",
     "MongoDB",
     "DynamoDB",

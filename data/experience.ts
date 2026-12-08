@@ -2,14 +2,28 @@ import { IExperience } from "../types";
 
 export const experience: IExperience[] = [
   {
+    position: "Technical Consultant (part-time)",
+    organization: "Visari",
+    duration: { start: "Nov 2026", end: "Present" },
+    description:
+      "Advise on an ophthalmology application. Improved CI/CD and reviewed the application's Medplum FHIR resources and PostgreSQL data structures.\n" +
+      "Reviewed how the application uses AI on Google Cloud and recommended improvements to its workflows and protection of personally identifiable information (PII).\n" +
+      "Ran load tests and estimated the infrastructure capacity needed for new environments.\n" +
+      "Help the team prepare the application for ONC health IT certification under the revised HTI-5 criteria.",
+    tags: ["Medplum", "FHIR", "PostgreSQL", "Google Cloud", "AI", "CI/CD", "Load testing"],
+  },
+  {
     position: "Full-stack Developer (full time, contract)",
     organization: "Perci Health (UK, remote)",
-    duration: { start: "Apr 2025", end: "Nov 2026" },
+    duration: { start: "Apr 2025", end: "Present" },
     description:
       "Rejoined Perci Health by request to co-lead the architecture and backend development of the next-generation healthcare platform, building a scalable Node.js/Firebase solution used across mobile and web clients within a team of 7 engineers.\n" +
       "Designed core backend foundations (API patterns, Firestore schema, security, versioning) and introduced a custom concurrency-protection layer that prevents race conditions and guarantees state integrity across all APIs.\n" +
       "Delivered end-to-end orchestration across scheduling, messaging, authentication, and care-pathway workflows, integrating systems such as Cal.com, GetStream, Awell, Medplum (FHIR), Descope, Customer.io, Slack, and Google Cloud Events.\n" +
       "Implemented Fast Healthcare Interoperability Resources (FHIR) data flows on Medplum and backend APIs used by the mobile app, supporting onboarding, scheduling, and care-delivery workflows.\n" +
+      "Use AI to plan features, write specifications and build prototypes with Perci's Figma components. Use it to write and review pull requests, monitor production and fix bugs as they surface.\n" +
+      "Run AI-assisted exploratory tests to identify usability issues and defects in the application.\n" +
+      "Run AI-assisted security checks in CI/CD and use Renovate to keep dependencies up to date. Currently planning application security tests with Anthropic's Claude Mythos.\n" +
       "Protected patient data by keeping PII out of logs and limiting staff access to patient data to what each role needs.\n" +
       "Collaborated closely with frontend engineers, QA, PM, a full-stack engineer, and the CTO to clarify backend interfaces, unblock development, and drive consistent adoption of platform patterns.\n" +
       "Played a key role in delivering a high-stakes demo for a major partner under extreme time pressure; the success directly supported new commercial agreements.",

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     ],
   },
   title: {
-    default: "Artur Ampilogov | AI Solutions Architect for Healthcare",
+    default: "Artur Ampilogov | AI Solutions Architect",
     template: "%s | Artur Ampilogov",
   },
   description:

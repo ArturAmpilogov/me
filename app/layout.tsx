@@ -8,7 +8,7 @@ import clsx from "clsx";
 import "../styles/global.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ampilogov.com"),
+  metadataBase: new URL("https://www.artur-ampilogov.com"),
   manifest: "/site.webmanifest",
   icons: {
     apple: {
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
     ],
   },
   title: {
-    default: "Artur Ampilogov — Engineering Leader & Software Architect",
+    default: "Artur Ampilogov | AI Solutions Architect for Healthcare",
     template: "%s | Artur Ampilogov",
   },
   description:
-    "Hands-on engineering leader and Staff-level Software Architect with 19+ years of experience in cloud architectures, engineering leadership, and full-stack development; health-tech focus (FHIR, Medplum, clinical workflows).",
+    "AI solutions architect and former CTO with 19+ years in software engineering. Clinical platforms, Medplum FHIR, generative AI, retrieval-augmented generation and patient data privacy.",
   openGraph: {
     type: "website",
     locale: "en_US",

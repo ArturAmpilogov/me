@@ -18,6 +18,15 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/CV-Artur-Ampilogov.pdf",
+        destination: "/AI%20Architect.pdf",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

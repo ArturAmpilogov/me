@@ -4,7 +4,7 @@ export const portfolio: IPortfolio[] = [
   {
     name: "Perci Health",
     description:
-      "A UK healthcare company and digital-health platform supporting people living with cancer, where I worked across two engagements (2021–2026). The work covered the CRM and referral system (React.JS + Node.JS), the Member and Clinical apps (Flutter + Node.JS), FHIR interoperability on Medplum, care pathways, clinical workflow automation for oncology nurses, patient-data privacy, and the platform on Google Cloud (GCP) and Firebase, along with TypeScript, Turborepo, Playwright, and many more.",
+      "Perci Health is a UK oncology care platform. I built the React and Node.js referrals CRM and co-led the architecture behind the member and clinician apps. I designed Medplum FHIR resources and Firestore data flows for care teams, fine-tuned Gemini on Google Cloud and used Amazon Textract for document text extraction.",
     link: "https://www.percihealth.com/",
     images: ["/img/portfolio/perci_member_app.webm", "/img/portfolio/perci_referrals.webm"],
     imageMaxWidth: 600,

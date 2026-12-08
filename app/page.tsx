@@ -7,7 +7,7 @@ export default function HomePage() {
     <main>
       <About
         name="Artur Ampilogov"
-        headline="AI Solutions Architect for Healthcare"
+        headline="AI Solutions Architect"
         photoUrl="/img/photo_2023.jpg"
         cvUrl="/AI%20Architect.pdf"
       >

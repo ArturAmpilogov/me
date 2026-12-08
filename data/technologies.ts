@@ -1,5 +1,6 @@
 export const technologies: { primary: readonly string[]; secondary: readonly string[] } = {
   primary: [
+    "Medplum FHIR",
     "Backend services (12 years)",
     "ASP.NET (Core) (6 years)",
     "Windows Presentation Foundation (WPF) (6 years)",

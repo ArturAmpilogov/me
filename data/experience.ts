@@ -43,11 +43,13 @@ export const experience: IExperience[] = [
     duration: { start: "Feb 2024", end: "Mar 2025" },
     description:
       "Contributed to the Core Platform team within a large UK marketplace company with more than 100 engineers, delivering shared tooling and platform upgrades used by more than 10 engineering teams across multiple products, improving consistency and development efficiency.\n" +
-      "Helped build an AI-powered image search prototype using GCP, Firestore, Cloud Run, and Gemini, exploring retrieval and ranking approaches for future product integration.\n" +
+      "Built image retrieval for a Gemini prototype on Google Cloud using Cloud Run and Firestore. It used image embeddings to find relevant images from free-text queries.\n" +
+      "Shipped an LLM-based feature for moderating marketplace reviews.\n" +
       "Owned the migration of Google Cloud Functions from v1 to v2 and upgraded organization tooling and backend services to .NET 8 and .NET 9 for the Bidding and Trades teams, increasing reliability, reducing cold starts, and improving deployment performance.\n" +
       "Enhanced organization-wide libraries by improving the internal logging system and implementing Streaming Pull support for GCP Pub/Sub consumers, increasing message throughput, reducing processing latency, and eliminating hundreds of incorrect error reports per day.\n" +
       "Strengthened observability by extending Datadog instrumentation, adding full request tracing and performance metrics across key backend services, improving issue detection and debugging speed for multiple teams.",
     tags: [
+      "Gemini",
       "C#.NET",
       "ASP.NET",
       "TypeScript",

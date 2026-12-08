@@ -3,13 +3,11 @@ import { IExperience } from "../types";
 export const experience: IExperience[] = [
   {
     position: "Technical Consultant (part-time)",
-    organization: "Visari (US)",
+    organization: "Visari (US, remote)",
     duration: { start: "Nov 2026", end: "Present" },
     description:
-      "Advise on a React ophthalmology application on Google Cloud (GCP). Reviewed its Medplum FHIR resources and PostgreSQL schema, and improved CI/CD.\n" +
-      "Reviewed how the application uses AI on Google Cloud and recommended improvements to its workflows and protection of personally identifiable information (PII).\n" +
-      "Ran load tests and estimated the infrastructure capacity needed for new environments.\n" +
-      "Help the team prepare the application for ONC health IT certification under the revised HTI-5 criteria.",
+      "I advise a US ophthalmology company on the architecture of its React application and its use of AI on Google Cloud. I reviewed AI workflows and recommended changes to protect personally identifiable information (PII).\n" +
+      "I reviewed the Medplum FHIR resources and PostgreSQL schema, improved CI/CD and ran load tests to estimate capacity for new environments. I also help the team prepare the application for ONC health IT certification under the revised HTI-5 criteria.",
     tags: ["React", "GCP", "Medplum FHIR", "PostgreSQL", "AI", "CI/CD", "Load testing"],
   },
   {
@@ -17,12 +15,11 @@ export const experience: IExperience[] = [
     organization: "Perci Health (UK, remote)",
     duration: { start: "Apr 2025", end: "Present" },
     description:
-      "Built CRM, from the React interface for referrals to the Node.js backend.\n" +
-      "Returned to co-lead architecture for the oncology care platform in a team of seven. Designed the Medplum FHIR data model, Firestore schema and versioned APIs used by the Flutter member and clinician apps.\n" +
-      "Cut response times for selected API calls from 30 seconds to 1 second by moving work to GCP Pub/Sub. Built safeguards against concurrent updates across the APIs.\n" +
-      "Built a TypeScript benefits system that checks coverage, tracks member allowances and handles billing through Xero. Refined the original seven-page brief with AI-assisted prototypes.\n" +
-      "Implemented multi-factor authentication with Descope, role-based access to patient data and audit trails in Medplum. Kept personally identifiable information out of logs.\n" +
-      "Integrated Awell care pathways, Cal.com scheduling and GetStream messaging.",
+      "I rejoined Perci Health to co-lead architecture and backend development for its oncology care platform. In a team of seven engineers, I work with the CTO, frontend engineers, QA and product to turn clinical workflows into APIs that the member and clinician apps can share.\n" +
+      "I built the referrals CRM from its React interface to the Node.js backend. I designed the Medplum FHIR data model, Firestore schema and versioned APIs, including safeguards against concurrent updates. Moving work to GCP Pub/Sub cut response times for selected API calls from 30 seconds to 1 second.\n" +
+      "Across my two engagements at Perci, I fine-tuned a Gemini model on Google Cloud and used Amazon Textract to extract text from documents. I use Claude Code and OpenAI Codex to prototype with Perci's Figma components, review pull requests and test workflows for usability issues.\n" +
+      "I built a TypeScript benefits system that checks coverage, tracks member allowances and handles Xero billing. AI-assisted prototypes helped clarify the original seven-page brief.\n" +
+      "I connected scheduling, messaging and care pathways through Cal.com, GetStream and Awell. Role-based access, audit trails and keeping personally identifiable information (PII) out of logs protect patient records.",
     tags: [
       "TypeScript",
       "React",
@@ -32,6 +29,8 @@ export const experience: IExperience[] = [
       "Firestore",
       "Pub/Sub",
       "Medplum FHIR",
+      "Gemini",
+      "Amazon Textract",
       "Flutter",
       "FlutterFlow",
       "REST API",
@@ -42,14 +41,14 @@ export const experience: IExperience[] = [
     organization: "Checkatrade (UK, remote)",
     duration: { start: "Feb 2024", end: "Mar 2025" },
     description:
-      "Worked on the Core Platform team at the UK's No. 1 platform for finding builders and other tradespeople. Delivered shared tools and platform upgrades to more than 10 teams in an engineering organisation of over 100 people.\n" +
-      "Prototyped image search with Gemini on Google Cloud Run. Combined retrieval-augmented generation (RAG) with image embeddings stored in Firestore to match free-text descriptions to images.\n" +
-      "Shipped an LLM-based feature for moderating marketplace reviews.\n" +
-      "Owned the migration of Google Cloud Functions from v1 to v2 and upgraded organization tooling and backend services to .NET 8 and .NET 9 for the Bidding and Trades teams, increasing reliability, reducing cold starts, and improving deployment performance.\n" +
-      "Enhanced organization-wide libraries by improving the internal logging system and implementing Streaming Pull support for GCP Pub/Sub consumers, increasing message throughput, reducing processing latency, and eliminating hundreds of incorrect error reports per day.\n" +
-      "Strengthened observability by extending Datadog instrumentation, adding full request tracing and performance metrics across key backend services, improving issue detection and debugging speed for multiple teams.",
+      "On the Core Platform team at the UK's No. 1 platform for finding builders and other tradespeople, I prototyped image search with Gemini on Google Cloud Run. I combined retrieval-augmented generation (RAG) with image embeddings stored in Firestore so people could find images by describing them in their own words.\n" +
+      "I shipped an LLM-based feature that moderated marketplace reviews. I also built shared tools used by more than 10 engineering teams, migrated services to Google Cloud Functions v2 and upgraded the Bidding and Trades backends to .NET 8 and 9.\n" +
+      "I added end-to-end request tracing in Datadog and improved Pub/Sub processing, eliminating hundreds of false error reports a day.",
     tags: [
       "Gemini",
+      "RAG",
+      "Firestore embeddings",
+      "Cloud Run",
       "C#.NET",
       "ASP.NET",
       "TypeScript",
@@ -164,14 +163,8 @@ export const experience: IExperience[] = [
     organization: "Kana (UK, remote)",
     duration: { start: "Jan 2022", end: "Sep 2022" },
     description:
-      "Led the architectural design of a greenfield Pricing SaaS platform while working closely with the CEO and engineering team to build a Next.js UI, multiple backend services, and ClickHouse/PostgreSQL analytics pipelines.\n" +
-      "Served as the senior engineer on the team, guiding architecture, reviewing PRs, supporting 3 full-stack engineers, and helping to mentor a fresh graduate.\n" +
-      "Introduced a TypeScript monorepo (Turborepo), designed the structure, and built CI/CD pipelines in GitHub Actions, significantly improving developer velocity and simplifying cross-service development.\n" +
-      "Implemented deep Stripe Billing integration (subscriptions, pricing models, webhooks), enabling A/B testing and flexible billing scenarios for customers.\n" +
-      "Created public NPM packages (client and server) used across the product to unify GraphQL access patterns and reduce duplication.\n" +
-      "Delivered a high-throughput Go service that held 1M connections in load testing on 2 GB RAM, eliminating Node.js/GraphQL performance bottlenecks and reducing cloud resource consumption.\n" +
-      "Selected and integrated ClickHouse for analytics workloads, and contributed to the integration of Redis and DynamoDB for supporting services.\n" +
-      "Collaborated daily with the CEO and product leadership, shaping technical decisions and delivering at a pace that consistently exceeded expectations.",
+      "I led architecture for a pricing SaaS platform, working with the CEO and three full-stack engineers. The platform used Next.js, Node.js and Go, with PostgreSQL and ClickHouse for analytics. My work also included prompt engineering with OpenAI's GPT models.\n" +
+      "I built a Go service that sustained one million connections on 2 GB of RAM in a load test. I integrated Stripe Billing for subscriptions and pricing experiments, published shared GraphQL client and server packages, and set up a TypeScript monorepo with GitHub Actions.",
     tags: [
       "GPT",
       "OpenAI",

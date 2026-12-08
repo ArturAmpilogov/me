@@ -6,5 +6,7 @@ export interface AboutProps extends DetailedHTMLProps<
 > {
   children: string;
   name: string;
+  headline: string;
+  cvUrl: string;
   photoUrl: string;
 }

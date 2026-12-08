@@ -5,16 +5,15 @@ import { aboutme, links } from "@/data";
 export default function HomePage() {
   return (
     <main>
-      <About name="Artur Ampilogov" photoUrl="/img/photo_2023.jpg">
+      <About
+        name="Artur Ampilogov"
+        headline="AI Solutions Architect for Healthcare"
+        photoUrl="/img/photo_2023.jpg"
+        cvUrl="/AI%20Architect.pdf"
+      >
         {aboutme}
       </About>
       <Links items={links} />
-      <section aria-label="CV download">
-        <h2>CV</h2>
-        <a href="/AI%20Architect.pdf" target="_blank" rel="noreferrer">
-          AI Architect.pdf
-        </a>
-      </section>
     </main>
   );
 }

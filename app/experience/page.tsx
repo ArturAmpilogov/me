@@ -8,7 +8,7 @@ import { languages, roles, technologies, education, certificates, experience } f
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional experience spanning 19+ years across healthcare, marketplaces, enterprise platforms, and cloud-native systems.",
+    "Work in clinical platform architecture and AI at Perci Health, Visari and Checkatrade, plus technical leadership and full-stack engineering experience.",
 };
 
 export default function ExperiencePage() {

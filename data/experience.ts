@@ -3,7 +3,7 @@ import { IExperience } from "../types";
 export const experience: IExperience[] = [
   {
     position: "Technical Consultant (part-time)",
-    organization: "Visari",
+    organization: "Visari (US)",
     duration: { start: "Nov 2026", end: "Present" },
     description:
       "Advise on a React ophthalmology application on Google Cloud (GCP). Reviewed its Medplum FHIR resources and PostgreSQL schema, and improved CI/CD.\n" +
@@ -42,7 +42,7 @@ export const experience: IExperience[] = [
     organization: "Checkatrade (UK, remote)",
     duration: { start: "Feb 2024", end: "Mar 2025" },
     description:
-      "Contributed to the Core Platform team within a large UK marketplace company with more than 100 engineers, delivering shared tooling and platform upgrades used by more than 10 engineering teams across multiple products, improving consistency and development efficiency.\n" +
+      "Worked on the Core Platform team at the UK's No. 1 platform for finding builders and other tradespeople. Delivered shared tools and platform upgrades to more than 10 teams in an engineering organisation of over 100 people.\n" +
       "Prototyped image search with Gemini on Google Cloud Run. Combined retrieval-augmented generation (RAG) with image embeddings stored in Firestore to match free-text descriptions to images.\n" +
       "Shipped an LLM-based feature for moderating marketplace reviews.\n" +
       "Owned the migration of Google Cloud Functions from v1 to v2 and upgraded organization tooling and backend services to .NET 8 and .NET 9 for the Bidding and Trades teams, increasing reliability, reducing cold starts, and improving deployment performance.\n" +

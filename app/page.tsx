@@ -11,8 +11,8 @@ export default function HomePage() {
       <Links items={links} />
       <section aria-label="CV download">
         <h2>CV</h2>
-        <a href="/CV-Artur-Ampilogov.pdf" target="_blank" rel="noreferrer">
-          CV-Artur-Ampilogov.pdf
+        <a href="/AI%20Architect.pdf" target="_blank" rel="noreferrer">
+          AI Architect.pdf
         </a>
       </section>
     </main>

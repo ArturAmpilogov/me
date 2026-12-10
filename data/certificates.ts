@@ -6,6 +6,13 @@ export const certificates: {
 } = {
   primary: [
     {
+      name: "Professional Agentic Architect",
+      organization: "Google Cloud",
+      dateOfIssue: "2026",
+      link: "/certificates/Google-Professional-Agentic-Architect.pdf",
+      tags: ["Google Cloud", "AI Agents"],
+    },
+    {
       name: "EITCA Artificial Intelligence Programme",
       organization: "European Information Technologies Certification Institute",
       dateOfIssue: "2023",

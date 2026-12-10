@@ -1,6 +1,6 @@
-import { About, Links } from "./resume";
+import { About } from "./resume";
 
-import { aboutme, links } from "@/data";
+import { aboutme } from "@/data";
 
 export default function HomePage() {
   return (
@@ -13,7 +13,6 @@ export default function HomePage() {
       >
         {aboutme}
       </About>
-      <Links items={links} />
     </main>
   );
 }

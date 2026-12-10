@@ -8,6 +8,7 @@ export const StackOverflowBadge = (): JSX.Element => {
         src="https://stackoverflow.com/users/flair/304371.png"
         width={208}
         height={58}
+        style={{ maxWidth: "100%", height: "auto" }}
         alt="profile for Artur A at Stack Overflow, Q&A for professional and enthusiast programmers"
         title="profile for Artur A at Stack Overflow, Q&A for professional and enthusiast programmers"
       />

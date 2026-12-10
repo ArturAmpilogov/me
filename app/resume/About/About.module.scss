@@ -4,9 +4,15 @@
   margin-bottom: 30px;
 }
 
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
 .description {
   display: grid;
-  grid-template-columns: 150px auto;
+  grid-template-columns: 160px auto;
 
   align-items: flex-start;
   gap: 20px;
@@ -19,9 +25,36 @@
   text-align: justify;
 }
 
+.badges {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+
+  margin: 12px 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.badges img {
+  display: block;
+
+  max-width: 100%;
+  height: auto;
+}
+
 @media (max-width: variables.$tablet-width) {
+  .badges {
+    grid-template-columns: repeat(3, minmax(0, 112px));
+    justify-items: stretch;
+  }
+
+  .description > div:first-child {
+    max-width: 100%;
+  }
+
   .description {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     justify-items: flex-start;
   }
 }

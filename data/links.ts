@@ -2,22 +2,17 @@ import { ILink } from "../types";
 
 export const links: ILink[] = [
   {
-    name: "Linkedin",
+    name: "LinkedIn",
     url: "https://www.linkedin.com/in/artur-ampilogov/",
     icon: "/img/icons/linkedin-48px.png",
   },
   {
-    name: "Stackoverflow",
-    url: "https://stackoverflow.com/users/304371/artur-a",
-    icon: "/img/icons/stackoverflow-48px.png",
-  },
-  {
-    name: "GitHub",
+    name: "Github",
     url: "https://github.com/ArturAmpilogov",
     icon: "/img/icons/github-48px.png",
   },
   {
-    name: "X (Twitter)",
+    name: "X.com",
     url: "https://x.com/a_ampilogov",
     icon: "/img/icons/xcom-48px.png",
   },

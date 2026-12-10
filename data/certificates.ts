@@ -8,7 +8,7 @@ export const certificates: {
     {
       name: "Professional Agentic Architect",
       organization: "Google Cloud",
-      dateOfIssue: "2026",
+      dateOfIssue: "December 2026",
       link: "/certificates/Google-Professional-Agentic-Architect.pdf",
       tags: ["Google Cloud", "AI Agents"],
     },

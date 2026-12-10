@@ -9,6 +9,7 @@ import Image from "next/image";
 const badges = [
   {
     name: "Google Cloud Professional Agentic Architect",
+    issued: "December 2026",
     image: "/img/badges/agentic-architect.png",
     id: "cff4596f-91dd-4a15-8370-860978e607a0",
   },
@@ -63,6 +64,7 @@ export const About = ({
                     height={112}
                   />
                 </a>
+                {badge.issued && <small className={styles.issued}>{badge.issued}</small>}
               </li>
             ))}
           </ul>

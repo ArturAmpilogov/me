@@ -32,11 +32,11 @@ export const metadata: Metadata = {
     ],
   },
   title: {
-    default: "Artur Ampilogov | AI Solutions Architect",
+    default: "Artur Ampilogov | Software Architecture & Product Leadership",
     template: "%s | Artur Ampilogov",
   },
   description:
-    "AI solutions architect and former CTO with 19+ years in software engineering. Clinical platforms, Medplum FHIR, generative AI, retrieval-augmented generation and patient data privacy.",
+    "Software architect and former CTO with 20 years in engineering, from building startup products to leading enterprise architecture. Recent work includes clinical platforms and AI privacy.",
   openGraph: {
     type: "website",
     locale: "en_US",
